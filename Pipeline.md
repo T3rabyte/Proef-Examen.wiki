@@ -24,13 +24,14 @@ Software volgorde
 We beginnen met concepten in Photoshop om de vervolgens te renderen in hetzelfde programma.
 Sommige sprites worden in Adobe Animate gestopt om te animeren voordat alles naar de devs
 geleverd word via Discord.
-Taakverdeling
+### Taakverdeling
 Toen we begonnen met dit project, hadden we verschillende belangrijke rollen verdeeld. Sarenka de
 scrum master, Anna de product owner, Jaimy de lead developer en Joost de lead artist.
 Aan het begin van de tweede sprint verschoven rollen een beetje, Zoals dat Eva de lead artist werd en
 Teun de lead Developer (Door ziekte van Jaimy). Dus Eva controleerde de dingen die de artists
 gemaakt hebben en die werden vervolgens door devs geïmplementeerd. Sarenka hield alle planning
 bij als scrum master en Anna maakte notulen en hield contact met klant.
+
 Om het duidelijk te maken:
 ### Artists
 - Sarenka – Scrum master
