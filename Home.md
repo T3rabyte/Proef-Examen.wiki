@@ -1,4 +1,4 @@
-# Proef proeve Wiki
+# Proef Examen Wiki
 Hier vind je de links naar de volgende producten:
 
 - [Functioneel Ontwerp van de game](https://github.com/T3rabyte/Proef-Examen)
