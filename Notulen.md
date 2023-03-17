@@ -1,1 +1,2 @@
-Hier komen de Notulen
+- Hier is onze [Scrum Documentatie](https://cdn.discordapp.com/attachments/1075018398355963997/1086274364539940914/Scrum_documentatie.pdf)
+- Onze Sprint Retrospectives zijn te vinden in de [Trello](https://trello.com/b/uovNuqbm/proef-proeve) onder de label "Retrospective 1" & "Retrospective 2"
